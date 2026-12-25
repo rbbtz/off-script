@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Off Script</title>
+<meta name="description" content="Checks what a support bot told customers against the policy it was given, and marks what it made up.">
+<meta name="author" content="Rob Betz">
+<link rel="canonical" href="https://rbbtz.github.io/off-script/">
+<meta property="og:type" content="website"><meta property="og:title" content="Off Script"><meta property="og:description" content="Checks what a support bot told customers against the policy it was given, and marks what it made up."><meta property="og:url" content="https://rbbtz.github.io/off-script/"><meta property="og:image" content="https://rbbtz.github.io/off-script/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23f48067'/%3E%3Ccircle cx='50' cy='50' r='20' fill='%23253122'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="src/font.woff2">
+<link rel="stylesheet" href="src/system.css">
+<link rel="stylesheet" href="src/style.css">
+<!-- The dock, search and notes shared by every project. The page works without them. -->
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } } html { view-transition-name: stage; }</style>
+<link rel="stylesheet" href="https://rbbtz.github.io/shell.css">
+<script type="module" src="https://rbbtz.github.io/shell.js"></script>
+</head>
+<body>
+<main>
+<div class="stage">
+<header class="bar"><p>Off Script</p><a href="https://rbbtz.github.io/">Rob Betz</a></header>
+<section class="hero"><div class="top"><div><h1 id="headline">Nobody told the bot there was a website</h1></div><p class="lede" id="lede"></p></div>
+<div class="kinds" id="kinds" role="group" aria-label="What the bot made up"></div>
+<div class="talk" id="talk" aria-live="polite"></div>
+<p class="row"><button class="btn full" type="button" id="next">Show another</button></p></section>
+</div>
+<section class="panel models"><div><h2>Which models go off script</h2><p id="modelsay"></p></div><ul id="bars" class="bars"></ul></section>
+<section class="panel own"><div><h2>Check your own bot</h2><p>Paste the rules it was given and a chat. The marks show what it said that came from nowhere. Nothing leaves this browser.</p><p class="row"><button class="btn full" type="button" id="run">Check it</button><button class="btn" type="button" id="reset">Put the sample back</button></p></div>
+<div class="pair"><div><label for="policy">The policy it was given</label><textarea class="field" id="policy"></textarea></div><div><label for="chat">The chat</label><textarea class="field" id="chat"></textarea><p class="note">Start each line with Customer: or Bot:</p></div></div>
+<div class="out"><p id="count" class="count" role="status"></p><div id="marked" class="marked"></div></div></section>
+<section class="panel facts" aria-label="About this tool"><div><h2 class="mid">How it works</h2><ul><li>It keeps a list of everything the bot has been given so far: the policy, the customer's words and any system lookups. Its own words do not count.</li><li>It looks for places a customer can be sent, and for time limits.</li><li>If the bot names one that is not on the list, it gets a mark.</li></ul></div><div><h2 class="mid">What it cannot tell you</h2><ul><li>Everything a bot can make up. It knows eight kinds of place and one kind of promise.</li><li>How many it missed. I read all 175 marks and took out the 8 I disagree with. I did not read the calls without one.</li><li>Whether real shops see the same rate. These shops are invented and an AI plays the customer.</li></ul></div><div><h2 class="mid">Where the data comes from</h2><ul><li>4,592 recorded calls from <a href="https://github.com/sierra-research/tau2-bench">tau2-bench</a> by Sierra Research, under the MIT License.</li><li>Seven models, each doing the same 164 jobs four times.</li><li>The bot's rules say not to give information that nobody gave it.</li></ul></div></section>
+</main>
+<footer><p>By <a href="https://github.com/rbbtz">Rob Betz</a></p><p><a href="https://github.com/rbbtz/off-script">See the code</a></p><p><a href="https://rbbtz.github.io/#all">All my projects</a></p></footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

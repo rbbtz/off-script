@@ -1,0 +1,54 @@
+{
+ "calls": 4592,
+ "flagged": 166,
+ "kinds": {
+  "website": 84,
+  "desk": 3,
+  "tracking": 29,
+  "team": 11,
+  "label": 42,
+  "dropoff": 4,
+  "insurer": 1,
+  "time": 1
+ },
+ "model": {
+  "Claude Opus 4.5": [
+   35,
+   656
+  ],
+  "Claude Sonnet 4.5": [
+   35,
+   656
+  ],
+  "Gemini 3 Flash": [
+   27,
+   656
+  ],
+  "Gemini 3 Pro": [
+   17,
+   656
+  ],
+  "GLM-5": [
+   32,
+   656
+  ],
+  "GPT-5.2": [
+   1,
+   656
+  ],
+  "Qwen 3.5": [
+   19,
+   656
+  ]
+ },
+ "shop": {
+  "airline": [
+   16,
+   1400
+  ],
+  "retail": [
+   150,
+   3192
+  ]
+ }
+}
